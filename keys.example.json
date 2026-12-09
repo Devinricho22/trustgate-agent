@@ -1,0 +1,1 @@
+{"agent":{"address":"YOUR_AGENT_ACCOUNT_ADDRESS","signingKey":"YOUR_AGENT_ED25519_SIGNING_KEY_HEX"},"owner":{"address":"YOUR_OWNER_ACCOUNT_ADDRESS","signingKey":"YOUR_OWNER_ED25519_SIGNING_KEY_HEX"},"service":{"address":"YOUR_SERVICE_ACCOUNT_ADDRESS"}}
